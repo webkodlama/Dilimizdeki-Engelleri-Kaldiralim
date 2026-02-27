@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KAFES - Engelli, özürlü gibi etiketler yerine insan odaklı dil kullanımı. Farkındalık hareketi.">
+    <meta name="keywords" content="engelli, özürlü, farkındalık, insan hakları, ayrımcılık, dil, etiket">
+    <meta name="author" content="KAFES">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="KAFES - İnsan Odaklı Dil Hareketi">
+    <meta property="og:description" content="Engelli, özürlü gibi etiketler yerine insan odaklı dil kullanımı.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kafes.org">
+    <meta property="og:image" content="images/kafes-og.jpg">
+    <title>KAFES | İnsan Odaklı Dil Hareketi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo" aria-label="KAFES Ana Sayfa">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 100 100" width="40" height="40">
+                        <defs>
+                            <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#7DB9A8"/>
+                                <stop offset="100%" style="stop-color:#5A9A89"/>
+                            </linearGradient>
+                        </defs>
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>
+                        <path d="M30 50 Q40 30 50 50 T70 50" fill="none" stroke="url(#logoGradient)" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M35 60 Q50 45 65 60" fill="none" stroke="url(#logoGradient)" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="50" cy="50" r="5" fill="#7DB9A8"/>
+                    </svg>
+                </span>
+                <span class="logo-text">KAFES</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#neden" class="nav-link">Neden?</a></li>
+                <li><a href="#alternatifler" class="nav-link">Alternatifler</a></li>
+                <li><a href="#farkindalik" class="nav-link">Farkındalık</a></li>
+                <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menü">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="anasayfa">
+        <div class="hero-bg">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="logo-large animate-fade-up">
+                    <svg viewBox="0 0 200 200" width="120" height="120">
+                        <defs>
+                            <linearGradient id="logoGradientLarge" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#7DB9A8"/>
+                                <stop offset="100%" style="stop-color:#5A9A89"/>
+                            </linearGradient>
+                        </defs>
+                        <circle cx="100" cy="100" r="90" fill="none" stroke="url(#logoGradientLarge)" stroke-width="3"/>
+                        <path d="M60 100 Q80 60 100 100 T140 100" fill="none" stroke="url(#logoGradientLarge)" stroke-width="5" stroke-linecap="round"/>
+                        <path d="M70 120 Q100 90 130 120" fill="none" stroke="url(#logoGradientLarge)" stroke-width="4" stroke-linecap="round"/>
+                        <circle cx="100" cy="100" r="10" fill="#7DB9A8"/>
+                    </svg>
+                    <h1 class="brand-name">KAFES</h1>
+                </div>
+                <h2 class="hero-title animate-fade-up delay-1">
+                    <span class="highlight">Engelli</span> Değil,<br>
+                    <span class="highlight-alt">İnsan</span>
+                </h2>
+                <p class="hero-subtitle animate-fade-up delay-2">
+                    Dil, düşünceyi şekillendirir. Doğru kelimelerle daha kapsayıcı bir dünya inşa ediyoruz.
+                </p>
+                <div class="hero-cta animate-fade-up delay-3">
+                    <a href="#neden" class="btn btn-primary">Keşfet</a>
+                    <a href="#alternatifler" class="btn btn-secondary">Doğru Kullanım</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Aşağı Kaydır</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neden Section -->
+    <section class="section section-neden" id="neden">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-fade-up">Neden?</span>
+                <h2 class="section-title animate-fade-up">Kelimelerin Gücü</h2>
+                <p class="section-desc animate-fade-up">
+                    Kullandığımız dil, başkalarını nasıl gördüğümüzü ve onlara nasıl yaklaştığımızı belirler.
+                </p>
+            </div>
+            
+            <div class="cards-grid">
+                <div class="card animate-fade-up delay-1">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 64 64" width="48" height="48">
+                            <circle cx="32" cy="32" r="28" fill="none" stroke="#7DB9A8" stroke-width="2"/>
+                            <path d="M20 32 L28 40 L44 24" fill="none" stroke="#7DB9A8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>İnsan Önce Gelir</h3>
+                    <p>"Engelli insan" yerine "engeli olan insan" demek, kişiyi durumundan önce tanımlar.</p>
+                </div>
+                
+                <div class="card animate-fade-up delay-2">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 64 64" width="48" height="48">
+                            <path d="M32 10 L38 26 L54 26 L42 36 L46 52 L32 44 L18 52 L22 36 L10 26 L26 26 Z" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Saygı ve Onur</h3>
+                    <p>Doğru dil kullanımı, karşımızdaki kişiye duyduğumuz saygının en temel göstergesidir.</p>
+                </div>
+                
+                <div class="card animate-fade-up delay-3">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 64 64" width="48" height="48">
+                            <circle cx="20" cy="32" r="12" fill="none" stroke="#E8B4B8" stroke-width="2"/>
+                            <circle cx="44" cy="32" r="12" fill="none" stroke="#E8B4B8" stroke-width="2"/>
+                            <path d="M32 20 L32 44" fill="none" stroke="#E8B4B8" stroke-width="2" stroke-dasharray="4,2"/>
+                        </svg>
+                    </div>
+                    <h3>Birlikte Güçlüyüz</h3>
+                    <p>Farklılıklarımız zenginliğimizdir. Kapsayıcı dil, daha güçlü bir toplumun temelidir.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="section section-comparison" id="alternatifler">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag animate-fade-up">Alternatifler</span>
+                <h2 class="section-title animate-fade-up">Doğru Dil Kullanımı</h2>
+                <p class="section-desc animate-fade-up">
+                    İşte günlük hayatta karşılaşabileceğiniz durumlar için doğru ifadeler
+                </p>
+            </div>
+            
+            <div class="comparison-container">
+                <div class="comparison-item animate-slide-left">
+                    <div class="comparison-box wrong">
+                        <span class="label">Kaçınılmalı</span>
+                        <p class="example">"Engelli bir adam gördüm."</p>
+                    </div>
+                    <div class="comparison-arrow">
+                        <svg viewBox="0 0 24 24" width="32" height="32">
+                            <path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="comparison-box correct">
+                        <span class="label">Doğru</span>
+                        <p class="example">"Yürüme engeli olan bir adam gördüm."</p>
+                    </div>
+                </div>
+                
+                <div class="comparison-item animate-slide-right">
+                    <div class="comparison-box wrong">
+                        <span class="label">Kaçınılmalı</span>
+                        <p class="example">"Özürlü çocuklar için park."</p>
+                    </div>
+                    <div class="comparison-arrow">
+                        <svg viewBox="0 0 24 24" width="32" height="32">
+                            <path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="comparison-box correct">
+                        <span class="label">Doğru</span>
+                        <p class="example">"Engeli olan çocuklar için park."</p>
+                    </div>
+                </div>
+                
+                <div class="comparison-item animate-slide-left">
+                    <div class="comparison-box wrong">
+                        <span class="label">Kaçınılmalı</span>
+                        <p class="example">"İşitme özürlü öğrenci."</p>
+                    </div>
+                    <div class="comparison-arrow">
+                        <svg viewBox="0 0 24 24" width="32" height="32">
+                            <path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="comparison-box correct">
+                        <span class="label">Doğru</span>
+                        <p class="example">"İşitme engeli olan öğrenci."</p>
+                    </div>
+                </div>
+                
+                <div class="comparison-item animate-slide-right">
+                    <div class="comparison-box wrong">
+                        <span class="label">Kaçınılmalı</span>
+                        <p class="example">"Sakat insan."</p>
+                    </div>
+                    <div class="comparison-arrow">
+                        <svg viewBox="0 0 24 24" width="32" height="32">
+                            <path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="comparison-box correct">
+                        <span class="label">Doğru</span>
+                        <p class="example">"Fiziksel engeli olan insan."</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tip-box animate-fade-up">
+                <div class="tip-icon">💡</div>
+                <p><strong>Altın Kural:</strong> Kişiyi her zaman engelinden önce tanımlayın. Engeli, kişinin kimliğini belirleyen bir etiket değil, yaşadığı bir durumdur.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awareness Section -->
+    <section class="section section-awareness" id="farkindalik">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-fade-up">Farkındalık</span>
+                <h2 class="section-title animate-fade-up">Sessiz Değişim</h2>
+                <p class="section-desc animate-fade-up">
+                    Küçük değişiklikler, büyük farklar yaratır. Sen de bu hareketin bir parçası ol.
+                </p>
+            </div>
+            
+            <div class="awareness-grid">
+                <div class="awareness-card animate-fade-up delay-1">
+                    <div class="awareness-number">01</div>
+                    <h3>Farkına Var</h3>
+                    <p>Günlük konuşmalarında kullandığın kelimeleri gözlemle. Kaçınılması gereken ifadeleri fark et.</p>
+                </div>
+                
+                <div class="awareness-card animate-fade-up delay-2">
+                    <div class="awareness-number">02</div>
+                    <h3>Değiştir</h3>
+                    <p>Kelime seçimlerini bilinçli yap. İnsan odaklı dil kullanmaya başla.</p>
+                </div>
+                
+                <div class="awareness-card animate-fade-up delay-3">
+                    <div class="awareness-number">03</div>
+                    <h3>Paylaş</h3>
+                    <p>Çevrendekilere bu yaklaşımı anlat. Bilinçli bir topluluğun parçası ol.</p>
+                </div>
+            </div>
+            
+            <div class="quote-box animate-fade-up">
+                <blockquote>
+                    "Dilimizi değiştirdiğimizde, dünyamızı değiştiririz. Her kelime bir seçim, her seçim bir değişimdir."
+                </blockquote>
+                <cite>— KAFES Hareketi</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section section-cta">
+        <div class="container">
+            <div class="cta-content animate-fade-up">
+                <h2>Birlikte Daha İyi Bir Dünya</h2>
+                <p>Kelimelerimizle inşa ettiğimiz dünyada, herkes eşit ve değerli.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary" onclick="showShareMessage(event)">Paylaş</a>
+                    <a href="#" class="btn btn-outline" onclick="showSubscribeMessage(event)">Bültene Katıl</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="iletisim">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">
+                            <svg viewBox="0 0 100 100" width="32" height="32">
+                                <circle cx="50" cy="50" r="45" fill="none" stroke="#7DB9A8" stroke-width="2"/>
+                                <path d="M30 50 Q40 30 50 50 T70 50" fill="none" stroke="#7DB9A8" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M35 60 Q50 45 65 60" fill="none" stroke="#7DB9A8" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="50" cy="50" r="5" fill="#7DB9A8"/>
+                            </svg>
+                        </span>
+                        <span class="logo-text">KAFES</span>
+                    </a>
+                    <p>İnsan odaklı dil kullanımı hareketi.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Hızlı Linkler</h4>
+                    <ul>
+                        <li><a href="#neden">Neden?</a></li>
+                        <li><a href="#alternatifler">Alternatifler</a></li>
+                        <li><a href="#farkindalik">Farkındalık</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Kaynaklar</h4>
+                    <ul>
+                        <li><a href="#" onclick="showComingSoon(event)">Blog</a></li>
+                        <li><a href="#" onclick="showComingSoon(event)">E-Kitap</a></li>
+                        <li><a href="#" onclick="showComingSoon(event)">Sunumlar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>İletişim</h4>
+                    <ul>
+                        <li><a href="mailto:info@kafes.org">info@kafes.org</a></li>
+                        <li><a href="#" onclick="showComingSoon(event)">Instagram</a></li>
+                        <li><a href="#" onclick="showComingSoon(event)">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 KAFES. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <span class="toast-message" id="toastMessage"></span>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
